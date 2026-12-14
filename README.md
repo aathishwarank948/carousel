@@ -1321,5 +1321,3 @@ App.css:
 ## RESULT
 The program for creating Image Carousel using React is executed successfully.
 
-## GitHub Repository
-https://github.com/aathishwarank948/carousel
